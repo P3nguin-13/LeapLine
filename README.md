@@ -3,11 +3,13 @@ LeapLine
 A multiplayer parkour game built by a three-person team in Unreal Engine 5.7.4 using Blueprints. Players learn the controls in a tutorial and then race across a randomized course.
 
 My contribution
+
 I built most of the movement systems, including sprinting, wall sliding and wall jumping. I also built the randomized map generator and tested movement and course generation as both host and client.
 How the course works
 The generator extends the course forward by choosing from tested platform offsets. A lateral offset changes which way the player has to steer. I tested jumps to either side before including them in the selection. Keeping previous platforms available lets a player who falls retry the course while the other player moves ahead.
 
 Multiplayer debugging
+
 A client could jump off a wall and snap back toward it. I compared the host and client views, adjusted how the jump was requested from the server and repeated the move from each side. The key check was whether both windows showed the same departure from the wall without a position correction.
 
 Run and test
